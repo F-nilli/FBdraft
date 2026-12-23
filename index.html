@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farmer Bill's homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#f3eae1}
+a{color:inherit}a:hover{opacity:.8}
+button,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #e2a04a;outline-offset:3px}
+summary{cursor:pointer}
+.links{display:flex}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.stage{position:sticky;top:0;height:clamp(620px,100vh,960px);height:clamp(620px,100svh,960px);overflow:hidden;--bw:clamp(270px,min(30vw,60vh),430px)}
+.passing{height:calc(clamp(620px,100vh,960px) + 250vh)}
+.copy{position:relative;z-index:7;width:58%;padding:clamp(100px,14vh,132px) 0 0;pointer-events:none}.flav{display:flex;gap:10px}.sw{width:62px;height:76px}.scrim{display:none}
+.bag{position:absolute;left:0;top:0;width:var(--bw);transform-origin:50% 50%}
+.it{position:absolute;pointer-events:none}.it img{display:block;width:100%;height:auto}
+.p0{left:58%;top:33%;width:clamp(72px,7.6vw,112px);z-index:6}.p1{left:87.5%;top:56%;width:clamp(72px,8vw,118px);z-index:2}.p2{left:61%;top:9%;width:clamp(62px,6.6vw,96px);z-index:2}.p4{left:55%;top:70%;width:clamp(96px,10vw,148px);z-index:2}
+.bar{position:sticky;top:0;height:0;z-index:50}.bar nav{position:absolute;left:0;right:0;top:0;transition:background .3s,padding .3s}.bar .logo{width:114px;transition:width .3s}.solid nav{background:#6f1720}.solid .logo{width:88px}
+.burger{display:none}.drop{display:none}.foot{display:grid;grid-template-columns:minmax(0,1.9fr) repeat(4,minmax(0,1fr));gap:44px 32px}.foot ul{list-style:none;margin:10px 0 0;padding:0}.foot li a,.foot li button{display:inline-flex;align-items:center;min-height:34px;padding:0;border:0;background:transparent;color:inherit;font-size:16px;text-decoration:none;text-align:left}
+
+@media(max-width:820px){.bar .logo{width:112px}.burger{display:inline-flex}.drop.open{display:block}.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot>:first-child{grid-column:1/-1}}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*clamp(18px,5vw,72px));padding:0 clamp(18px,5vw,72px);scroll-padding:0 clamp(18px,5vw,72px)}.reel::-webkit-scrollbar{display:none}.reel figure{flex:0 0 clamp(168px,16.4vw,216px);margin:0;scroll-snap-align:start}
+.flat .passing{height:auto}.flat .stage{position:relative;height:760px;--bw:384px}
+@media(max-width:820px){.scrim{display:block;position:absolute;z-index:6;left:0;right:0;bottom:0;height:250px;background:currentColor;-webkit-mask:linear-gradient(to top,#000 62%,transparent);mask:linear-gradient(to top,#000 62%,transparent)}.links{display:none}.two{grid-template-columns:minmax(0,1fr)}.stage{--bw:clamp(190px,min(62vw,calc((100svh - 440px)*.72)),260px)}.copy{position:absolute;inset:0;width:auto;padding:88px 18px 18px;display:flex;flex-direction:column}.reel figure{flex-basis:46vw}.pick{margin-top:auto!important}.sw{width:44px;height:56px}.flav{gap:7px}.p0{left:7%;top:41%;width:52px}.p1{left:77%;top:52%;width:66px}.p2{display:none}.p4{left:-3%;top:61%;width:80px}}
+@media(prefers-reduced-motion:no-preference){.bob{animation:bob 6s ease-in-out infinite}.bob.k1b{animation-duration:7.5s;animation-delay:-2s}.bob.k2b{animation-duration:9s;animation-delay:-5s}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 22px}
+.ribbon{clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%,14px 50%)}
+.scene{-webkit-mask:url(images/farm.webp) 50% 100%/100% auto no-repeat;mask:url(images/farm.webp) 50% 100%/100% auto no-repeat}
+.land{position:relative;margin-top:-26px;aspect-ratio:2400/800}.land img{position:absolute;left:-2%;bottom:-1px;width:104%;height:auto;display:block}.land .far{bottom:20%}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}.land{margin-top:0;aspect-ratio:2400/1480}.land img{width:190%;left:-78%}.land .far{left:-50%}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+.deal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:14px 26px;align-items:end}.pace{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding-right:0}.shelf{position:relative;height:276px;margin-top:10px}.sbag{position:absolute;bottom:14px;width:142px;margin-left:-71px;transform-origin:50% 100%;transition:transform .55s cubic-bezier(.2,.9,.25,1.12),opacity .3s}.g0{left:15%}.g1{left:38.300%}.g2{left:61.700%}.g3{left:85%}
+.si{position:absolute;z-index:0;transition:opacity .45s}.i0{left:-1%;top:6%;width:78px}.i1{left:23.700%;top:36%;width:70px}.i2{left:70.200%;top:4%;width:70px}.i3{right:-2%;top:54%;width:76px}
+.plans{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-top:10px}.star{position:absolute;left:calc(77.400% - 52px);top:-54px;width:104px;height:104px;z-index:4;display:flex;align-items:center;justify-content:center;transform:rotate(9deg)}
+@media(max-width:820px){.shelf{height:236px}.sbag{width:104px;margin-left:-52px}.g0{left:16%}.g1{left:38.700%}.g2{left:61.300%}.g3{left:84%}.si{width:44px!important}.i0{left:-2%}.plans{grid-template-columns:minmax(0,1fr)}.star{left:auto;top:-30px;right:8px}.deal{grid-template-columns:minmax(0,1fr)}}
+@keyframes bob{0%,100%{transform:translateY(-8px) rotate(-4deg)}50%{transform:translateY(9px) rotate(5deg)}}
+</style>
+</helmet>
+<div ref="{{root}}" class="{{rootCls}}" style="font-family: Archivo, Arial, sans-serif; font-size: 16px; line-height: 1.5; color: #211410; background: #f3eae1; overflow-x: clip">
+
+<div style="background: #1c3551; color: #f3eae1; text-align: center; padding: 10px 16px; font-size: 15px; font-weight: 600">Subscribe and save 25% on every order. Free shipping over $120.</div>
+
+<div ref="{{bar}}" class="{{barCls}}" style="color: #f3eae1">
+<nav aria-label="Main" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px clamp(18px, 5vw, 72px)">
+<a href="#top" aria-label="Farmer Bill's home" style="margin-right: 24px"><img class="logo" src="images/logo-light.png" alt="Farmer Bill's" style="display: block; height: auto"></a>
+<div class="links" style="gap: 30px; margin-right: auto; font-weight: 600">
+<a href="#shop" style="text-decoration: none">Shop</a>
+<a href="#label" style="text-decoration: none">Read the label</a>
+<a href="our-mission.html" style="text-decoration: none">Our mission</a>
+<a href="#questions" style="text-decoration: none">Questions</a>
+</div>
+<a href="#shop" style="display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; padding: 0 18px; background: #f3eae1; color: #211410; font-weight: 700; text-decoration: none">Cart ({{cartCount}})</a>
+<button type="button" class="burger" onClick="{{menu}}" aria-label="Menu" aria-expanded="{{open}}" style="align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 2px solid #f3eae1; background: transparent; color: #f3eae1"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><path d="M0 2h20M0 8h20M0 14h20" stroke="currentColor" stroke-width="2.5"></path></svg></button>
+<div class="{{dropCls}}" style="position: absolute; left: 0; right: 0; top: 100%; background: #6f1720; padding: 6px 18px 18px">
+<a href="#shop" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Shop</a>
+<a href="#label" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Read the label</a>
+<a href="our-mission.html" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Our mission</a>
+<a href="#questions" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Questions</a>
+</div>
+</nav>
+</div>
+<header id="top" class="passing">
+<div class="stage" onMouseMove="{{drift}}" style="background: #6f1720; color: #f3eae1">
+<div class="wave" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: -70px; bottom: -10px; z-index: 0; transform: translateY(110%)">
+<svg class="crest" viewBox="0 0 2400 70" preserveAspectRatio="none" style="display: block; width: 200%; height: 71px"><path d="M0 34 C150 4 280 58 450 40 S760 2 930 30 S1120 60 1200 34 S1350 4 1480 58 S1650 40 1960 2 S2130 30 2400 34 V71 H0 Z" fill="currentColor"></path></svg>
+<div style="position: absolute; inset: 70px 0 0; background: currentColor"></div>
+</div>
+<button type="button" class="bag" onClick="{{b0.pick}}" aria-label="Show Original" style="padding: 0; border: 0; background: transparent"><img src="images/bag-original.webp" alt="Original bag" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 26px 24px rgba(20, 4, 2, .45))"></button>
+<button type="button" class="bag" onClick="{{b1.pick}}" aria-label="Show Datil Pepper" style="padding: 0; border: 0; background: transparent"><img src="images/bag-datil.webp" alt="Datil Pepper bag" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 26px 24px rgba(20, 4, 2, .45))"></button>
+<button type="button" class="bag" onClick="{{b2.pick}}" aria-label="Show Garlic &amp; Herb" style="padding: 0; border: 0; background: transparent"><img src="images/bag-garlic-herb.webp" alt="Garlic &amp; Herb bag" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 26px 24px rgba(20, 4, 2, .45))"></button>
+<button type="button" class="bag" onClick="{{b3.pick}}" aria-label="Show Smokehouse" style="padding: 0; border: 0; background: transparent"><img src="images/bag-smokehouse.webp" alt="Smokehouse bag" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 26px 24px rgba(20, 4, 2, .45))"></button>
+<div class="it p0 f0" aria-hidden="true"><div class="bob k0b"><img src="images/stick-1.webp" alt="" style="width: 92%; margin-left: 0%; transform: rotate(-20deg); filter: drop-shadow(0 16px 14px rgba(15, 4, 2, .5))"></div></div>
+<div class="it p1 f0" aria-hidden="true"><div class="bob k1b"><img src="images/allspice.webp" alt=""></div></div>
+<div class="it p2 f0" aria-hidden="true"><div class="bob k2b"><img src="images/coriander.webp" alt=""></div></div>
+<div class="it p4 f0" aria-hidden="true"><div class="bob k1b"><img src="images/nutmeg.webp" alt=""></div></div>
+<div class="it p0 f1" aria-hidden="true"><div class="bob k1b"><img src="images/stick-2.webp" alt="" style="width: 58%; margin-left: 30%; transform: rotate(-26deg); filter: drop-shadow(0 16px 14px rgba(15, 4, 2, .5))"></div></div>
+<div class="it p1 f1" aria-hidden="true"><div class="bob k2b"><img src="images/datil-halves.webp" alt=""></div></div>
+<div class="it p2 f1" aria-hidden="true"><div class="bob k0b"><img src="images/datil-upright.webp" alt=""></div></div>
+<div class="it p4 f1" aria-hidden="true"><div class="bob k2b"><img src="images/datil.webp" alt=""></div></div>
+<div class="it p0 f2" aria-hidden="true"><div class="bob k2b"><img src="images/stick-3.webp" alt="" style="width: 88%; margin-left: 0%; transform: rotate(-34deg); filter: drop-shadow(0 16px 14px rgba(15, 4, 2, .5))"></div></div>
+<div class="it p1 f2" aria-hidden="true"><div class="bob k0b"><img src="images/rosemary.webp" alt=""></div></div>
+<div class="it p2 f2" aria-hidden="true"><div class="bob k1b"><img src="images/basil.webp" alt=""></div></div>
+<div class="it p4 f2" aria-hidden="true"><div class="bob k0b"><img src="images/garlic.webp" alt=""></div></div>
+<div class="it p0 f3" aria-hidden="true"><div class="bob k0b"><img src="images/stick-1.webp" alt="" style="width: 92%; margin-left: 0%; transform: rotate(-14deg); filter: drop-shadow(0 16px 14px rgba(15, 4, 2, .5))"></div></div>
+<div class="it p1 f3" aria-hidden="true"><div class="bob k1b"><img src="images/turmeric.webp" alt=""></div></div>
+<div class="it p2 f3" aria-hidden="true"><div class="bob k2b"><img src="images/paprika.webp" alt=""></div></div>
+<div class="it p4 f3" aria-hidden="true"><div class="bob k1b"><img src="images/dried-pepper.webp" alt=""></div></div>
+<div class="scrim" aria-hidden="true"></div>
+<div style="padding: 0 clamp(18px, 5vw, 72px)">
+<div class="copy">
+<h1 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(62px, min(12.2vw, 22vh), 190px); line-height: .86; letter-spacing: -.045em; white-space: nowrap">STEAK,<br>TO-GO.</h1>
+<p class="lede" style="margin: clamp(12px, 2.2vh, 20px) 0 0; max-width: 33em; font-size: clamp(15px, 1.35vw, 18px); line-height: 1.45">56g of protein in one bag. We cut it, season it, hang it and leave it alone. Air pulls the water out and the beef stays put. South African farmers worked that out before refrigerators.</p>
+<div class="pick" style="margin-top: clamp(16px, 3vh, 28px)">
+<div aria-live="polite"><p style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-size: 28px; line-height: 1.1">{{heroName}}</p><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.35">{{heroNote}}</p></div>
+<div style="display: flex; align-items: center; gap: 12px 22px; margin-top: 16px; pointer-events: auto">
+<div class="flav" role="group" aria-label="Pick a flavor">
+<button type="button" class="sw" onClick="{{b0.pick}}" aria-label="Original" aria-pressed="{{b0.on}}" style="padding: 5px; border: 3px solid {{b0.ring}}; background: #8f1c20"><img src="images/bag-original.webp" alt="" style="display: block; height: 100%; width: auto; margin: 0 auto"></button>
+<button type="button" class="sw" onClick="{{b1.pick}}" aria-label="Datil Pepper" aria-pressed="{{b1.on}}" style="padding: 5px; border: 3px solid {{b1.ring}}; background: #c45418"><img src="images/bag-datil.webp" alt="" style="display: block; height: 100%; width: auto; margin: 0 auto"></button>
+<button type="button" class="sw" onClick="{{b2.pick}}" aria-label="Garlic &amp; Herb" aria-pressed="{{b2.on}}" style="padding: 5px; border: 3px solid {{b2.ring}}; background: #426228"><img src="images/bag-garlic-herb.webp" alt="" style="display: block; height: 100%; width: auto; margin: 0 auto"></button>
+<button type="button" class="sw" onClick="{{b3.pick}}" aria-label="Smokehouse" aria-pressed="{{b3.on}}" style="padding: 5px; border: 3px solid {{b3.ring}}; background: #4a2c17"><img src="images/bag-smokehouse.webp" alt="" style="display: block; height: 100%; width: auto; margin: 0 auto"></button>
+</div>
+<a href="#shop" style="flex: none; display: inline-flex; align-items: center; min-height: 56px; padding: 0 clamp(12px, 2vw, 30px); background: #f3eae1; color: #211410; font-weight: 700; font-size: clamp(16px, 1.5vw, 19px); text-decoration: none">Get the sticks</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<section id="label" style="scroll-margin-top: 52px; padding: clamp(40px, 5vw, 68px) clamp(18px, 5vw, 72px); background: #fffaf4">
+<div class="split" style="gap: 32px clamp(32px, 5vw, 72px); align-items: center; max-width: 1120px; margin: 0 auto">
+<div>
+<h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Clean ingredients only.</h2>
+<p style="margin: 14px 0 0; max-width: 27em">Water is the second ingredient in a lot of meat sticks. Here's the whole back of ours. Tap anything that looks suspicious.</p>
+<div role="group" aria-label="Flavor" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="4"><button type="button" onClick="{{t.pick}}" aria-pressed="{{t.on}}" style="min-height: 44px; padding: 0 14px; border: 2px solid {{t.line}}; background: {{t.bg}}; color: {{t.fg}}; font-weight: 700; font-size: 15px">{{t.name}}</button></sc-for>
+</div>
+<div aria-live="polite" style="margin-top: 22px; min-height: 128px; box-sizing: border-box; padding: 20px 22px; background: #1c3551; color: #f3eae1">
+<p style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1">{{ing.name}}</p>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 1.4">{{ing.note}}</p>
+</div>
+</div>
+<div style="background: #ecd8b8; padding: 10px; box-shadow: 0 18px 34px rgba(60, 30, 12, .22)">
+<div style="border: 3px solid {{lab.color}}; outline: 1px solid {{lab.color}}; outline-offset: -8px; overflow: hidden">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 16px 20px 0; color: {{lab.color}}; font-weight: 700; font-size: 14px"><span>Steak to go</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0L14.300 7.200L20.500 3.500L17.600 10.100L24 12L17.600 13.900L20.500 20.500L14.300 16.800L12 24L9.700 16.800L3.500 20.500L6.400 13.900L0 12L6.400 10.100L3.500 3.500L9.700 7.200Z" fill="currentColor"></path></svg><span>Florida, USA</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; margin-top: 2px">
+<img src="images/logo-dark.png" alt="Farmer Bill's" style="display: block; width: 138px; height: auto">
+<p class="ribbon" style="margin: 8px 0 0; padding: 7px 34px; background: {{lab.color}}; color: #f7e6cc; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.1">{{lab.name}}</p>
+</div>
+<div class="facts" style="padding: 18px 22px 0">
+<div style="border: 2px solid #211410; padding: 8px 10px; background: #f7ebd6; font-size: 14px; line-height: 1.35">
+<p style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 23px; line-height: 1.05">Nutrition facts</p>
+<p style="margin: 4px 0 0">4 servings per bag</p>
+<div style="display: flex; justify-content: space-between; padding-bottom: 5px; border-bottom: 8px solid #211410; font-weight: 700"><span>Serving size</span><span>1 oz</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 4px solid #211410; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 18px"><span>Calories</span><span style="font-size: 30px; line-height: 1.2">{{lab.cal}}</span></div>
+<sc-for list="{{lab.rows}}" as="r" hint-placeholder-count="5"><div style="display: flex; justify-content: space-between; padding: 3px 0; border-bottom: 1px solid #211410"><b>{{r.k}}</b><span>{{r.v}}</span></div></sc-for>
+</div>
+<div style="font-size: 15px">
+<div style="display: grid"><sc-for list="{{ghosts}}" as="g" hint-placeholder-count="4"><p aria-hidden="true" style="grid-area: 1 / 1; visibility: hidden; margin: 0; line-height: 2"><b style="font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400;">Ingredients: </b><sc-for list="{{g.items}}" as="w" hint-placeholder-count="7"><span style="display: inline-block; margin-right: 5px; padding: 2px 4px 2px 0; font-weight: 600; white-space: nowrap">{{w}},</span></sc-for></p></sc-for><p style="grid-area: 1 / 1; margin: 0; line-height: 2"><b style="font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400;">Ingredients: </b><sc-for list="{{ings}}" as="i" hint-placeholder-count="7"><span style="display: inline-block; margin-right: 5px; white-space: nowrap"><button type="button" onClick="{{i.pick}}" aria-pressed="{{i.on}}" style="padding: 2px 4px; margin: 0 -4px; border: 0; border-bottom: 2px dotted {{lab.color}}; background: {{i.bg}}; color: {{i.fg}}; font-weight: 600; line-height: 1.35">{{i.name}}</button><span>{{i.sep}}</span></span></sc-for></p></div>
+<p style="margin: 12px 0 0; font-size: 13px; line-height: 1.45">No sugar. No nitrates added, except those naturally occurring in salt.</p>
+</div>
+</div>
+<div aria-hidden="true" class="scene" style="height: 92px; margin-top: 4px; background: {{lab.color}}"></div>
+<div style="display: flex; justify-content: space-between; gap: 10px; padding: 11px 20px 16px; background: {{lab.color}}; color: #f7e6cc; font-weight: 700; font-size: clamp(12px, 1.1vw, 14px); white-space: nowrap"><span>Grass-fed beef</span><span>56g protein</span><span>Net wt 4 oz</span></div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section id="shop" style="scroll-margin-top: 52px; overflow: hidden; background: {{sel.color}}; color: #f3eae1; transition: background .5s; padding: clamp(30px, 3.2vw, 44px) clamp(18px, 5vw, 72px) clamp(34px, 3.6vw, 50px)">
+<div style="max-width: 1120px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px">
+<h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Pick a bag.</h2>
+<div role="group" aria-label="Flavor" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{flavors}}" as="f" hint-placeholder-count="5"><button type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="min-height: 44px; padding: 0 15px; border: 2px solid #f3eae1; background: {{f.bg}}; color: {{f.fg}}; font-weight: 700; font-size: 15px">{{f.name}}</button></sc-for>
+</div>
+</div>
+<div class="shelf">
+<div class="si i0" aria-hidden="true" style="opacity: {{s0_0}}"><div class="bob k0b"><img src="images/nutmeg.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i1" aria-hidden="true" style="opacity: {{s0_1}}"><div class="bob k1b"><img src="images/peppercorns.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i2" aria-hidden="true" style="opacity: {{s0_2}}"><div class="bob k2b"><img src="images/coriander.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i3" aria-hidden="true" style="opacity: {{s0_3}}"><div class="bob k0b"><img src="images/allspice.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i0" aria-hidden="true" style="opacity: {{s1_0}}"><div class="bob k1b"><img src="images/datil.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i1" aria-hidden="true" style="opacity: {{s1_1}}"><div class="bob k2b"><img src="images/datil-halves.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i2" aria-hidden="true" style="opacity: {{s1_2}}"><div class="bob k0b"><img src="images/datil-upright.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i3" aria-hidden="true" style="opacity: {{s1_3}}"><div class="bob k1b"><img src="images/datil-slices.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i0" aria-hidden="true" style="opacity: {{s2_0}}"><div class="bob k2b"><img src="images/garlic.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i1" aria-hidden="true" style="opacity: {{s2_1}}"><div class="bob k0b"><img src="images/rosemary.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i2" aria-hidden="true" style="opacity: {{s2_2}}"><div class="bob k1b"><img src="images/onion-rings.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i3" aria-hidden="true" style="opacity: {{s2_3}}"><div class="bob k2b"><img src="images/basil.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i0" aria-hidden="true" style="opacity: {{s3_0}}"><div class="bob k0b"><img src="images/dried-pepper.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i1" aria-hidden="true" style="opacity: {{s3_1}}"><div class="bob k1b"><img src="images/turmeric.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i2" aria-hidden="true" style="opacity: {{s3_2}}"><div class="bob k2b"><img src="images/paprika.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<div class="si i3" aria-hidden="true" style="opacity: {{s3_3}}"><div class="bob k0b"><img src="images/onion.webp" alt="" style="display: block; width: 100%; height: auto"></div></div>
+<button type="button" class="sbag g0" onClick="{{pick0}}" aria-label="Original" aria-pressed="{{v0.on}}" style="padding: 0; border: 0; background: transparent; z-index: {{v0.z}}; opacity: {{v0.o}}; transform: {{v0.t}}"><img src="images/bag-original.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 16px rgba(15, 5, 3, .42))"></button>
+<button type="button" class="sbag g1" onClick="{{pick1}}" aria-label="Datil Pepper" aria-pressed="{{v1.on}}" style="padding: 0; border: 0; background: transparent; z-index: {{v1.z}}; opacity: {{v1.o}}; transform: {{v1.t}}"><img src="images/bag-datil.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 16px rgba(15, 5, 3, .42))"></button>
+<button type="button" class="sbag g2" onClick="{{pick2}}" aria-label="Garlic &amp; Herb" aria-pressed="{{v2.on}}" style="padding: 0; border: 0; background: transparent; z-index: {{v2.z}}; opacity: {{v2.o}}; transform: {{v2.t}}"><img src="images/bag-garlic-herb.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 16px rgba(15, 5, 3, .42))"></button>
+<button type="button" class="sbag g3" onClick="{{pick3}}" aria-label="Smokehouse" aria-pressed="{{v3.on}}" style="padding: 0; border: 0; background: transparent; z-index: {{v3.z}}; opacity: {{v3.o}}; transform: {{v3.t}}"><img src="images/bag-smokehouse.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 16px rgba(15, 5, 3, .42))"></button>
+</div>
+<div class="plans">
+<div style="position: relative; background: #f3eae1; color: #211410; padding: clamp(18px, 2vw, 26px)">
+<div aria-hidden="true" class="star"><svg viewBox="0 0 120 120" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible"><path d="M60 0L69.500 14.500L83 3.600L87.300 20.400L103.600 14.600L102.300 31.900L119.600 32.700L112.800 48.600L120 60L112.800 71.400L119.600 87.300L102.300 88.100L103.600 105.400L87.300 99.600L83 116.400L69.500 105.500L60 120L50.500 105.500L37 116.400L32.700 99.600L16.400 105.400L17.700 88.100L.400 87.300L7.200 71.400L0 60L7.200 48.600L.400 32.700L17.700 31.900L16.400 14.600L32.700 20.400L37 3.600L50.500 14.500Z" fill="#c04a12" stroke="#f3eae1" stroke-width="5" paint-order="stroke"></path></svg><span style="position: relative; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; color: #fff; font-size: 26px; line-height: .86; text-align: center">25%<br>off</span></div>
+<div class="deal"><div><p style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 23px; line-height: 1.1">Subscribe</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 16px; margin-top: 6px">
+<span style="font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(50px, 5vw, 64px); line-height: .9; letter-spacing: -.045em; font-variant-numeric: tabular-nums">{{subPrice}}</span>
+<span style="padding-bottom: 4px"><s style="display: block; font-size: 24px; font-weight: 600; line-height: 1.1; color: #6d574c; text-decoration-thickness: 3px; text-decoration-color: #c04a12">{{oncePrice}}</s><b style="display: block; margin-top: 4px; font-size: 17px; color: #3f5525">You keep {{keep}}</b></span>
+</div>
+<p style="margin: 14px 0 0; font-size: 15px"><b>That's {{yearly}} a year you don't spend.</b> Skip or cancel anytime.</p></div>
+<div><div class="pace"><span style="font-weight: 600; font-size: 15px">Every</span>
+<div role="group" aria-label="Delivery every" style="display: flex; gap: 6px"><sc-for list="{{paces}}" as="p" hint-placeholder-count="3"><button type="button" onClick="{{p.pick}}" aria-pressed="{{p.on}}" style="min-height: 44px; padding: 0 13px; border: 2px solid #211410; background: {{p.bg}}; color: {{p.fg}}; font-weight: 700; font-size: 15px">{{p.label}}</button></sc-for></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px">
+<div style="display: flex; align-items: center; border: 2px solid #211410">
+<button type="button" onClick="{{less}}" aria-label="One fewer" style="width: 44px; height: 54px; border: 0; background: transparent; color: #211410; font-size: 22px">−</button>
+<span aria-live="polite" style="width: 26px; text-align: center; font-weight: 700">{{qty}}</span>
+<button type="button" onClick="{{more}}" aria-label="One more" style="width: 44px; height: 54px; border: 0; background: transparent; color: #211410; font-size: 22px">+</button>
+</div>
+<button type="button" onClick="{{addSub}}" style="flex: 1 1 190px; min-height: 58px; padding: 0 8px; border: 0; background: #6f1720; color: #f3eae1; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px; white-space: nowrap">{{subLabel}}</button>
+</div>
+</div></div>
+</div>
+<div style="display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: clamp(18px, 2vw, 26px); border: 2px solid rgba(243, 234, 225, .55)">
+<div><p style="margin: 0; font-weight: 700; font-size: 18px">Just this once</p>
+<p style="margin: 4px 0 0; font-weight: 700; font-size: 32px; line-height: 1.1; font-variant-numeric: tabular-nums">{{oncePrice}}</p>
+<p style="margin: 8px 0 0; font-size: 15px">Full price. You'll be back in a week, and you'll pay it again.</p></div>
+<button type="button" onClick="{{addOnce}}" style="min-height: 48px; padding: 0 16px; border: 2px solid #f3eae1; background: transparent; color: #f3eae1; font-weight: 700">{{onceLabel}}</button>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 16px; font-size: 15px; font-weight: 600"><span aria-live="polite" style="min-width: 15em">{{shipLine}}</span><div style="flex: 1 1 200px; height: 8px; background: rgba(243, 234, 225, .28)"><div style="height: 100%; width: {{shipPct}}; background: #f3eae1; transition: width .4s"></div></div><span>Pay by card or bitcoin.</span></div>
+</div>
+</section>
+
+<section id="ranch" style="scroll-margin-top: 52px; position: relative; display: flex; align-items: flex-end; min-height: clamp(380px, 34vw, 480px); background: #0d0806; color: #f3eae1">
+<img src="images/cattle.jpg" alt="Black cattle grazing in tall grass beside a split-rail fence at dusk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(13, 8, 6, .05) 20%, rgba(13, 8, 6, .9) 88%)"></div>
+<div class="split" style="position: relative; flex: 1; gap: 16px clamp(32px, 5vw, 72px); align-items: end; max-width: 1120px; margin: 0 auto; padding: 150px clamp(18px, 5vw, 72px) clamp(30px, 3.4vw, 46px)">
+<h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Ask your snack which ranch it came from.</h2>
+<div><p style="margin: 0; max-width: 34em">Ours came from Fort McCoy Ranch in Florida. Thousands of acres of pasture, forest and wetland, w/ its own USDA-inspected processing. They run tours. Don't take our word for it, go look.</p>
+<a href="https://fortmccoyranch.com" style="display: inline-flex; align-items: center; min-height: 46px; margin-top: 16px; padding: 0 22px; border: 2px solid #f3eae1; font-weight: 700; text-decoration: none">Visit the ranch</a></div>
+</div>
+</section>
+
+
+<section id="mission" style="scroll-margin-top: 52px; position: relative; overflow: hidden; background: #ecd8b8; color: #211410; text-align: center">
+<div style="position: relative; z-index: 3; max-width: 660px; margin: 0 auto; padding: clamp(44px, 5vw, 70px) 18px 0">
+<h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Good beef used to be ordinary food.</h2>
+<p style="margin: 14px auto 0; max-width: 31em; font-size: 18px">We want it back on ordinary tables, raised by American ranchers who can make a living doing it.</p>
+<a href="our-mission.html" style="display: inline-flex; align-items: center; min-height: 52px; margin-top: 20px; padding: 0 28px; background: #1c3551; color: #f3eae1; font-weight: 700; text-decoration: none">Read our mission</a>
+</div>
+<div class="land">
+<img class="far" src="images/farm.webp" alt="An engraving of a Florida ranch: a barn, a wind pump, palms, live oaks and a pond">
+<img class="near" src="images/herd.webp" alt="Three black beef cattle grazing in tall grass">
+</div>
+</section>
+<section id="reels" style="scroll-margin-top: 52px; padding: clamp(40px, 5vw, 68px) clamp(18px, 5vw, 72px); overflow: hidden; background: #1c3551; color: #f3eae1">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; margin-bottom: 24px">
+<div><h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Take their word for it.</h2>
+<p style="margin: 8px 0 0"><b>4.8 average</b> across 440+ customer reviews</p></div>
+<div style="display: flex; gap: 10px"><button type="button" onClick="{{back}}" aria-label="Previous videos" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 2px solid #f3eae1; background: transparent; color: #f3eae1"><svg width="14" height="22" viewBox="0 0 14 22" aria-hidden="true"><path d="M12 2L3 11L12 20" fill="none" stroke="currentColor" stroke-width="3"></path></svg></button><button type="button" onClick="{{next}}" aria-label="More videos" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 2px solid #f3eae1; background: transparent; color: #f3eae1"><svg width="14" height="22" viewBox="0 0 14 22" aria-hidden="true"><path d="M2 2L11 11L2 20" fill="none" stroke="currentColor" stroke-width="3"></path></svg></button></div>
+</div>
+<div ref="{{reel}}" class="reel">
+<figure><button type="button" onClick="{{r0.play}}" aria-label="{{r0.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r0.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r0.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+<figure><button type="button" onClick="{{r1.play}}" aria-label="{{r1.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r1.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r1.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+<figure><button type="button" onClick="{{r2.play}}" aria-label="{{r2.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r2.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r2.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+<figure><button type="button" onClick="{{r3.play}}" aria-label="{{r3.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r3.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r3.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+<figure><button type="button" onClick="{{r4.play}}" aria-label="{{r4.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r4.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r4.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+<figure><button type="button" onClick="{{r5.play}}" aria-label="{{r5.label}}" style="position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; overflow: hidden; background: #0d0806"><img src="{{r5.src}}" alt="Mia holding a bag of Farmer Bill's beef sticks" style="display: block; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border: 3px solid #f3eae1; border-radius: 50%; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(13, 8, 6, .3); opacity: {{r5.dim}}; transition: opacity .2s"><svg width="20" height="22" viewBox="0 0 22 24" aria-hidden="true"><path d="M2 1L21 12L2 23Z" fill="#f3eae1"></path></svg></span></button><figcaption style="margin-top: 8px; font-size: 15px; font-weight: 600"><a href="https://www.instagram.com/p/DeKU0soJK_I/" style="text-decoration: none">@miakapro</a></figcaption></figure>
+</div>
+<figure style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 40px; margin: 30px 0 0; padding-top: 20px; border-top: 2px solid #5b7089"><blockquote style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.05; letter-spacing: -.02em">"This is basically steak you can take anywhere."</blockquote><figcaption><b>Steven Arena</b>, founder of MASA Chips</figcaption></figure>
+</section>
+<section id="questions" style="scroll-margin-top: 52px; padding: clamp(40px, 5vw, 68px) clamp(18px, 5vw, 72px)">
+<div class="split" style="gap: 28px clamp(32px, 6vw, 96px); max-width: 1120px; margin: 0 auto">
+<h2 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(30px, 3.5vw, 46px); line-height: 1; letter-spacing: -.03em">Fair questions.</h2>
+<div style="border-top: 2px solid #211410">
+<details open="" style="border-bottom: 2px solid #211410; padding: 13px 0"><summary style="font-weight: 700; font-size: 18px">Does it need a fridge?</summary><p style="margin: 8px 0 0">Sealed, no. That was the whole point of drying it.</p></details>
+<details style="border-bottom: 2px solid #211410; padding: 13px 0"><summary style="font-weight: 700; font-size: 18px">Any nitrates?</summary><p style="margin: 8px 0 0">None added. The only ones in there occur naturally in salt.</p></details>
+<details style="border-bottom: 2px solid #211410; padding: 13px 0"><summary style="font-weight: 700; font-size: 18px">Can I get out of the subscription?</summary><p style="margin: 8px 0 0">Skip or cancel anytime, from your account.</p></details>
+<details style="border-bottom: 2px solid #211410; padding: 13px 0"><summary style="font-weight: 700; font-size: 18px">You really take bitcoin?</summary><p style="margin: 8px 0 0">Yes. Dollars still work too, for now.</p></details>
+</div>
+</div>
+</section>
+<footer style="background: #6f1720; color: #f3eae1; padding: clamp(38px, 4vw, 56px) clamp(18px, 5vw, 72px) 22px">
+<div style="max-width: 1240px; margin: 0 auto">
+<div class="foot">
+<div>
+<img src="images/logo-light.png" alt="Farmer Bill's" style="display: block; width: min(100%, 190px); height: auto">
+<form onSubmit="{{join}}" style="margin-top: 20px; max-width: 380px">
+<label for="email" style="display: block; font-weight: 700; font-size: 17px">New batches, first dibs</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px">
+<input id="email" type="email" required="" placeholder="you@example.com" style="flex: 1 1 170px; min-width: 0; min-height: 46px; box-sizing: border-box; padding: 0 16px; border: 0; background: #f3eae1; color: #211410">
+<button type="submit" style="min-height: 46px; padding: 0 18px; border: 2px solid #f3eae1; background: transparent; color: #f3eae1; font-weight: 700">{{joinLabel}}</button>
+</div>
+</form>
+</div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Shop</h3><ul>
+<li><a href="#shop" onClick="{{buy4}}">Variety pack</a></li>
+<li><a href="#shop" onClick="{{buy0}}">Original</a></li>
+<li><a href="#shop" onClick="{{buy1}}">Datil Pepper</a></li>
+<li><a href="#shop" onClick="{{buy2}}">Garlic &amp; Herb</a></li>
+<li><a href="#shop" onClick="{{buy3}}">Smokehouse</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">About</h3><ul>
+<li><a href="our-mission.html">Our mission</a></li>
+<li><a href="#ranch">The ranch</a></li>
+<li><a href="#label">Read the label</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Help</h3><ul>
+<li><a href="#questions">Questions</a></li>
+<li><a href="https://farmerbillsprovisions.com/pages/contact">Contact</a></li>
+<li><a href="https://farmerbillsprovisions.com/a/account/login">My subscription</a></li>
+<li><a href="https://farmerbillsprovisions.com/pages/refund-policy">Returns</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Social</h3><div style="display: flex; flex-wrap: wrap; margin-top: 10px"><a href="https://www.instagram.com/farmerbillsprovisions/" aria-label="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"></circle></svg></a><a href="https://twitter.com/FarmerBills" aria-label="X" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5L20 20.5M20 3.5L4 20.5" fill="none" stroke="currentColor" stroke-width="2.6"></path></svg></a><a href="https://www.facebook.com/farmerbillsprovisions/" aria-label="Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-8h2.8l.5-3.3h-3.3V7.8c0-1 .4-1.7 1.8-1.7H17V3.2C16.600 3.100 15.700 3 14.700 3 12.100 3 10.300 4.600 10.300 7.400v2.300H7.400V13h2.900v8z" fill="currentColor"></path></svg></a></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; margin-top: 34px; padding-top: 16px; border-top: 1px solid #b9797c; font-size: 15px">
+<span>© 2026 Farmer Bill's Provisions. Made in the USA.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 22px"><a href="https://farmerbillsprovisions.com/pages/terms-of-service">Terms</a><a href="https://farmerbillsprovisions.com/pages/privacy-policy">Privacy</a><a href="https://farmerbillsprovisions.com/pages/subscription-policy">Subscription policy</a></span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":4840}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    // a page that cannot scroll (the canvas view, an export) gets the unpinned layout
+    this.isFlat = () => window.innerHeight > 2000;
+    this.state = { ing: 'Apple cider vinegar', fl: 4, lab: 0, solid: false, open: false, every: 4, said: '', play: -1, tick: 0, qty: 1, count: 0, spent: 0, joined: false, h: 0, flat: this.isFlat() };
+    this.root = (el) => { this.el = el; };
+    this.bar = (el) => { this.barEl = el; };
+    this.reel = (el) => { this.reelEl = el; };
+    this.slide = (d) => { if (this.reelEl) this.reelEl.scrollBy({ left: d * (this.reelEl.querySelector('figure').offsetWidth + 16) * 2, behavior: this.still() ? 'auto' : 'smooth' }); };
+    this.cur = 0; this.goal = 0; this.mx = 0; this.my = 0; this.gx = 0; this.gy = 0;
+    this.still = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.all = (q) => Array.from(this.el.querySelectorAll(q));
+    this.wake = () => { if (!this.raf) this.raf = requestAnimationFrame(this.frame); };
+
+    this.read = () => {
+      if (!this.el) return;
+      if (this.state.flat) return this.wake();
+      const past = (box, pin) => {
+        const room = box.offsetHeight - pin.offsetHeight;
+        return Math.max(0, Math.min(1, -box.getBoundingClientRect().top / room));
+      };
+      const r = past(this.el.querySelector('.passing'), this.el.querySelector('.stage')) * 3.35;
+      const i = Math.min(3, Math.floor(r)), t = Math.max(0, Math.min(1, (r - i - 0.2) / 0.6));
+      this.goal = i >= 3 ? 3 : i + t * t * (3 - 2 * t);
+      const solid = this.el.querySelector('.stage').getBoundingClientRect().bottom < 80;
+      if (solid !== this.state.solid) this.setState({ solid });
+      this.wake();
+    };
+
+    this.goTo = (i) => {
+      this.setState({ fl: i, lab: i });
+      if (this.state.flat) { this.goal = i; return this.wake(); }
+      const box = this.el.querySelector('.passing'), room = box.offsetHeight - this.el.querySelector('.stage').offsetHeight;
+      window.scrollTo(0, window.scrollY + box.getBoundingClientRect().top + room * (i / 3.35) + 1);
+      this.read();
+    };
+
+    this.drift = (e) => {
+      this.gx = e.clientX / window.innerWidth - 0.5;
+      this.gy = e.clientY / Math.min(1000, window.innerHeight) - 0.5;
+      this.wake();
+    };
+
+    this.frame = () => {
+      this.raf = 0;
+      if (!this.el) return;
+      const still = this.still(), k = still ? 1 : 0.13;
+      this.cur += (this.goal - this.cur) * k;
+      this.mx += (this.gx - this.mx) * 0.08; this.my += (this.gy - this.my) * 0.08;
+      if (still) { this.mx = 0; this.my = 0; }
+      this.draw();
+      const busy = Math.abs(this.goal - this.cur) > 0.0005 || (!still && (Math.abs(this.gx - this.mx) > 0.002 || Math.abs(this.gy - this.my) > 0.002));
+      if (busy) this.wake();
+      const h = Math.round(this.cur);
+      if (h !== this.state.h) this.setState({ h });
+    };
+
+    this.draw = () => {
+      const COL = ['#6f1720', '#a8451a', '#4d662e', '#7a4c2a'], stage = this.el.querySelector('.stage');
+      const W = stage.offsetWidth, H = stage.offsetHeight, p = this.cur, phone = W <= 820;
+      const bags = this.all('.stage .bag'), bw = bags[0].offsetWidth, bh = bags[0].offsetHeight;
+      if (phone) this.under = this.el.querySelector('.copy > p').getBoundingClientRect().bottom - stage.getBoundingClientRect().top + 10;
+      // the curve: [slot, x, y, scale, tilt]
+      const front = phone ? (this.under + bh / 2) / H : 0.63;
+      const PATH = phone
+        ? [[-1, 0.2, 1.7, 1.15, 16], [0, 0.5, front, 1, 5], [1, 0.95, front - 0.13, 0.5, -12], [2, 0.86, 0.2, 0.3, 9], [3, 1.2, -0.2, 0.2, -10]]
+        : [[-1, 0.55, 1.75, 1.2, 18], [0, 0.76, front, 1, 5], [1, 0.935, 0.42, 0.5, -13], [2, 0.79, 0.12, 0.36, 9], [3, 0.7, -0.35, 0.25, -10]];
+      const at = (s) => {
+        let i = 0; while (i < 3 && s > PATH[i + 1][0]) i++;
+        const a = PATH[i], b = PATH[i + 1], t = (s - a[0]) / (b[0] - a[0]);
+        return a.map((v, n) => v + (b[n] - v) * t);
+      };
+      bags.forEach((el, f) => {
+        let s = f - p, grow = 1;
+        if (s < -0.7) { grow = Math.min(1, (-0.7 - s) / 0.3); s = Math.min(3, s + 4); if (s < 3 && f - p > -1) s = 3; }
+        const q = at(s);
+        el.style.transform = 'translate(' + (q[1] * W - bw / 2 - this.mx * 14 * q[3]).toFixed(1) + 'px,' + (q[2] * H - bh / 2 - this.my * 10 * q[3]).toFixed(1) + 'px) rotate(' + q[4].toFixed(2) + 'deg) scale(' + (q[3] * grow).toFixed(3) + ')';
+        el.style.zIndex = s < 0 ? 4 : 3 - Math.round(s);
+      });
+      const i = Math.min(3, Math.floor(p + 0.0005)), t = Math.max(0, p - i);
+      stage.style.background = COL[i];
+      const wave = stage.querySelector('.wave');
+      wave.style.color = COL[Math.min(3, i + 1)];
+      wave.style.transform = 'translateY(' + ((1 - t) * 108).toFixed(2) + '%)';
+      stage.querySelector('.scrim').style.color = COL[Math.min(3, t > 0.3 ? i + 1 : i)];
+      stage.querySelector('.crest').style.transform = 'translateX(' + (-t * 45).toFixed(2) + '%)';
+      const DEPTH = [46, 30, 60, 14, 96, 18];
+      for (let f = 0; f < 4; f++) {
+        const d = f - p, o = Math.max(0, 1 - Math.abs(d) * 1.8);
+        this.all('.stage .f' + f).forEach((el, n) => {
+          el.style.opacity = o.toFixed(3);
+          el.style.visibility = o ? 'visible' : 'hidden';
+          el.style.transform = 'translate(' + (-this.mx * DEPTH[n]).toFixed(1) + 'px,' + (d * H * (0.25 + DEPTH[n] / 130) - this.my * DEPTH[n]).toFixed(1) + 'px) rotate(' + (d * 40).toFixed(1) + 'deg)';
+        });
+      }
+      const land = this.el.querySelector('.land'), box = land.getBoundingClientRect();
+      const off = this.state.flat || this.still() ? 0 : Math.max(-1, Math.min(1, (box.top + box.height / 2 - window.innerHeight * 0.6) / window.innerHeight));
+      land.querySelector('.far').style.transform = 'translate(' + (off * -14).toFixed(1) + 'px,' + (off * -46).toFixed(1) + 'px)';
+      land.querySelector('.near').style.transform = 'translateX(' + (off * 22).toFixed(1) + 'px)';
+    };
+
+    // land jump links just below the sticky header
+    this.jump = (e) => {
+      const a = e.target.closest && e.target.closest('a[href^="#"]');
+      const to = a && this.el && this.el.querySelector(a.getAttribute('href'));
+      if (!to || this.state.flat) return;
+      e.preventDefault();
+      if (this.state.open) this.setState({ open: false });
+      const y = to.id === 'top' ? 0 : window.scrollY + to.getBoundingClientRect().top - (to.id === 'ranch' ? 60 : window.innerWidth > 820 ? 40 : 46);
+      window.scrollTo({ top: y, behavior: 'auto' });
+    };
+
+    this.resize = () => {
+      const flat = this.isFlat();
+      if (flat !== this.state.flat) this.setState({ flat });
+      this.read(); this.wake();
+    };
+  }
+  componentDidMount() {
+    document.addEventListener('scroll', this.read, { capture: true, passive: true });
+    window.addEventListener('resize', this.resize);
+    document.addEventListener('click', this.jump, true);
+    this.resize();
+    this.later = setTimeout(this.resize, 400);
+  }
+  componentWillUnmount() {
+    document.removeEventListener('scroll', this.read, { capture: true });
+    window.removeEventListener('resize', this.resize);
+    document.removeEventListener('click', this.jump, true);
+    clearTimeout(this.later); clearTimeout(this.said); clearInterval(this.reelTimer); cancelAnimationFrame(this.raf);
+  }
+  renderVals() {
+    const s = this.state, usd = (n) => '$' + n.toFixed(2), ink = '#211410', cream = '#f3eae1';
+    const NOTE = {
+      'Beef': "Steak cuts, grass-fed, American. It's first on the list because it's most of the bag.",
+      'Apple cider vinegar': 'This is around the spot where a lot of sticks list water.',
+      'Salt': 'Vinegar and salt kept beef good on the road long before anyone owned a cooler.',
+      'Coriander': 'The spice that makes it taste like droewors.',
+      'Black pepper': "It's pepper. You've met.",
+      'Nutmeg': 'A little. Your grandmother would approve.',
+      'Allspice': 'One berry, in spite of the name.',
+      'Datil pepper': 'A small, hot Florida pepper. St. Augustine is very proud of it.',
+      'Garlic powder': "Garlic, dried and ground. You'll know.",
+      'Rosemary': 'The one herb that can stand up to beef.',
+      'Onion powder': "Quiet. You'd miss it if it left.",
+      'Basil': 'Yes, on beef. Try it before you write to us.',
+      'Parsley': 'Not a garnish this time.',
+      'Smoked paprika': 'Red peppers. Smoked, dried, ground.',
+      'Turmeric': 'The golden one. Earthy, a bit peppery.'
+    };
+    const LIST = [
+      ['Beef', 'Apple cider vinegar', 'Salt', 'Coriander', 'Black pepper', 'Nutmeg', 'Allspice'],
+      ['Beef', 'Apple cider vinegar', 'Salt', 'Coriander', 'Black pepper', 'Datil pepper', 'Nutmeg', 'Allspice'],
+      ['Beef', 'Salt', 'Apple cider vinegar', 'Garlic powder', 'Rosemary', 'Onion powder', 'Black pepper', 'Basil', 'Parsley'],
+      ['Beef', 'Salt', 'Apple cider vinegar', 'Coriander', 'Smoked paprika', 'Onion powder', 'Black pepper', 'Turmeric']
+    ];
+    const FL = [
+      ['Original', '120 cal per oz', '#6f1720', 18],
+      ['Datil Pepper', '130 cal per oz', '#a8451a', 18],
+      ['Garlic & Herb', '130 cal per oz', '#4d662e', 18],
+      ['Smokehouse', '130 cal per oz', '#7a4c2a', 18],
+      ['Variety pack', 'One bag of each', '#1c3551', 69]
+    ];
+    const LINE = ['Coriander, black pepper, nutmeg, allspice.', "Florida's own hot pepper, w/ nutmeg and allspice.", 'Garlic, rosemary, basil, parsley.', 'Smoked paprika, onion, turmeric, black pepper.'];
+    const pack = s.fl === 4, l = s.lab;
+    const ing = LIST[l].includes(s.ing) ? s.ing : 'Apple cider vinegar';
+    const out = {};
+    for (let f = 0; f < 4; f++) {
+      out['b' + f] = { on: f === s.h, ring: f === s.h ? cream : 'rgba(243,234,225,.35)', pick: () => this.goTo(f) };
+      const up = f === s.fl;
+      out['v' + f] = { on: pack || up, z: up ? 3 : 1, o: pack || up ? 1 : 0.62, t: pack ? 'translateY(' + [-4, -20, -20, -4][f] + 'px) rotate(' + [-7, -2.5, 2.5, 7][f] + 'deg) scale(1.04)' : up ? 'translateY(-6px) scale(1.12)' : 'translateY(4px) rotate(' + (f < s.fl ? -4 : 4) + 'deg) scale(.8)' };
+      out['pick' + f] = () => this.setState({ fl: f, said: '' });
+      for (let q = 0; q < 4; q++) out['s' + f + '_' + q] = pack ? (f === q ? 1 : 0) : up ? 1 : 0;
+    }
+    const cur = FL[s.fl], full = cur[3] * s.qty, less = full * 0.75, left = 120 - s.spent;
+    const FR = ["images/reel-1.jpg", "images/reel-2.jpg", "images/reel-3.jpg", "images/reel-4.jpg", "images/reel-5.jpg", "images/reel-6.jpg"];
+    const buy = (cost, said) => () => {
+      this.setState({ count: s.count + s.qty, spent: s.spent + cost, said });
+      clearTimeout(this.said); this.said = setTimeout(() => this.setState({ said: '' }), 1800);
+      if (!this.still()) this.all('.sbag').forEach((el, f) => {
+        if (pack || f === s.fl) el.firstElementChild.animate([{ transform: 'none' }, { transform: 'translateY(-30px) rotate(-3deg)', offset: 0.35 }, { transform: 'translateY(4px)', offset: 0.75 }, { transform: 'none' }], { duration: 520, delay: pack ? f * 70 : 0, easing: 'ease-out' });
+      });
+    };
+    FR.forEach((x, i) => {
+      const on = s.play === i;
+      out['r' + i] = { src: FR[(i + (on ? s.tick : 0)) % FR.length], dim: on ? 0 : 1, label: on ? 'Pause the preview' : 'Play the preview', play: () => {
+        clearInterval(this.reelTimer);
+        this.setState({ play: on ? -1 : i, tick: 0 });
+        if (!on) this.reelTimer = setInterval(() => this.setState({ tick: this.state.tick + 1 }), 700);
+      } };
+    });
+    return {
+      ...out,
+      root: this.root, rootCls: s.flat ? 'flat' : 'live', drift: this.drift,
+      heroName: FL[s.h][0], heroNote: LINE[s.h], bar: this.bar, barCls: s.solid || s.open ? 'bar solid' : 'bar', open: s.open, dropCls: s.open ? 'drop open' : 'drop',
+      menu: () => this.setState({ open: !s.open }), shut: () => this.setState({ open: false }),
+      reel: this.reel, back: () => this.slide(-1), next: () => this.slide(1),
+      ...Object.fromEntries(FL.map((x, i) => ['buy' + i, () => this.setState({ fl: i })])),
+      tabs: LIST.map((x, i) => ({ name: FL[i][0], on: i === l, line: FL[i][2], bg: i === l ? FL[i][2] : 'transparent', fg: i === l ? cream : ink, pick: () => this.setState({ lab: i }) })),
+      lab: { name: FL[l][0], color: FL[l][2], cal: l ? 130 : 120, rows: [['Protein', '14g'], ['Sugar', '0g']].concat(l ? [['Total fat', '[TBC]'], ['Total carbs', '[TBC]'], ['Sodium', '[TBC]']] : [['Total fat', '7g'], ['Total carbs', '1g'], ['Sodium', '500mg']]).map(([k, v]) => ({ k, v })) },
+      ing: { name: ing, note: NOTE[ing] },
+      ings: LIST[l].map((x, i) => ({ name: x, sep: i < LIST[l].length - 1 ? ',' : '.', on: x === ing, bg: x === ing ? '#1c3551' : 'transparent', fg: x === ing ? cream : ink, pick: () => this.setState({ ing: x }) })),
+      ghosts: LIST.map((items) => ({ items })),
+      flavors: [4, 0, 1, 2, 3].map((i) => [FL[i], i]).map(([x, i]) => ({ name: x[0], on: i === s.fl, bg: i === s.fl ? cream : 'transparent', fg: i === s.fl ? ink : cream, pick: () => this.setState({ fl: i, said: '' }) })),
+      sel: { color: cur[2] },
+      subPrice: usd(less), oncePrice: usd(full), keep: usd(full - less), yearly: '$' + Math.round((full - less) * 52 / s.every),
+      paces: [2, 4, 8].map((w) => ({ label: w + ' weeks', on: w === s.every, bg: w === s.every ? ink : 'transparent', fg: w === s.every ? cream : ink, pick: () => this.setState({ every: w }) })),
+      qty: s.qty, less: () => this.setState({ qty: Math.max(1, s.qty - 1) }), more: () => this.setState({ qty: Math.min(12, s.qty + 1) }),
+      cartCount: s.count,
+      addSub: buy(less, 'sub'), addOnce: buy(full, 'once'),
+      subLabel: s.said === 'sub' ? "You're in. Good call." : 'Subscribe and save', onceLabel: s.said === 'once' ? 'In the cart' : 'Buy it once',
+      shipLine: left > 0 ? usd(left) + ' away from free shipping' : 'Free shipping. Done.',
+      shipPct: Math.min(100, (s.spent / 120) * 100) + '%',
+      join: (e) => { e.preventDefault(); this.setState({ joined: true }); },
+      joinLabel: s.joined ? "You're in" : 'Sign me up'
+    };
+  }
+}
+</script>
+</body>
+</html>

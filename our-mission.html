@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our mission</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#f3eae1}
+a{color:inherit}a:hover{opacity:.8}
+button,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #e2a04a;outline-offset:3px}
+.soon{flex:1 0 auto;display:flex;flex-direction:column;background:#ecd8b8;overflow:hidden}
+.road{position:relative;height:90px;background:#6f1720}.dash{position:absolute;left:0;right:0;top:56%;height:5px;background:repeating-linear-gradient(90deg,#ecd8b8 0 54px,transparent 54px 108px)}
+.truck{position:absolute;left:clamp(18px,5vw,72px);bottom:45px;width:clamp(240px,36vw,460px)}
+.links{display:flex}
+.bar{position:sticky;top:0;height:0;z-index:50}.bar nav{position:absolute;left:0;right:0;top:0;transition:background .3s,padding .3s}.bar .logo{width:114px;transition:width .3s}.solid nav{background:#6f1720}.solid .logo{width:88px}
+.burger{display:none}.drop{display:none}.foot{display:grid;grid-template-columns:minmax(0,1.9fr) repeat(4,minmax(0,1fr));gap:44px 32px}.foot ul{list-style:none;margin:10px 0 0;padding:0}.foot li a,.foot li button{display:inline-flex;align-items:center;min-height:34px;padding:0;border:0;background:transparent;color:inherit;font-size:16px;text-decoration:none;text-align:left}
+
+@media(max-width:820px){.bar .logo{width:112px}.burger{display:inline-flex}.drop.open{display:block}.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot>:first-child{grid-column:1/-1}}
+@media(max-width:820px){.links{display:none}}
+</style>
+</helmet>
+<div style="font-family: Archivo, Arial, sans-serif; font-size: 16px; line-height: 1.5; color: #211410; background: #f3eae1; overflow-x: clip; min-height: 100vh; display: flex; flex-direction: column">
+<div class="bar solid" style="color: #f3eae1">
+<nav aria-label="Main" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px clamp(18px, 5vw, 72px)">
+<a href="index.html" aria-label="Farmer Bill's home" style="margin-right: 24px"><img class="logo" src="images/logo-light.png" alt="Farmer Bill's" style="display: block; height: auto"></a>
+<div class="links" style="gap: 30px; margin-right: auto; font-weight: 600">
+<a href="index.html" style="text-decoration: none">Shop</a>
+<a href="index.html" style="text-decoration: none">Read the label</a>
+<a href="#top" style="text-decoration: none">Our mission</a>
+<a href="index.html" style="text-decoration: none">Questions</a>
+</div>
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; padding: 0 18px; background: #f3eae1; color: #211410; font-weight: 700; text-decoration: none">Shop</a>
+<button type="button" class="burger" onClick="{{menu}}" aria-label="Menu" aria-expanded="{{open}}" style="align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 2px solid #f3eae1; background: transparent; color: #f3eae1"><svg width="20" height="16" viewBox="0 0 20 16" aria-hidden="true"><path d="M0 2h20M0 8h20M0 14h20" stroke="currentColor" stroke-width="2.5"></path></svg></button>
+<div class="{{dropCls}}" style="position: absolute; left: 0; right: 0; top: 100%; background: #6f1720; padding: 6px 18px 18px">
+<a href="index.html" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Shop</a>
+<a href="index.html" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Read the label</a>
+<a href="#top" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Our mission</a>
+<a href="index.html" onClick="{{shut}}" style="text-decoration: none; display: block; padding: 13px 0; font-size: 20px; font-weight: 700; border-bottom: 1px solid #b9797c">Questions</a>
+</div>
+</nav>
+</div>
+<main id="top" class="soon">
+<div style="padding: clamp(120px, 13vw, 170px) clamp(18px, 5vw, 72px) clamp(170px, 22vw, 260px)">
+<p style="margin: 0; font-size: clamp(18px, 1.7vw, 22px); font-weight: 600">Our mission</p>
+<h1 style="margin: 12px 0 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(46px, 9.6vw, 124px); line-height: .95; letter-spacing: -.045em; color: #211410">Coming soon.</h1>
+</div>
+<div class="road" aria-hidden="true" style="margin-top: auto"><div class="dash"></div><div class="truck"><div class="body"><img src="images/truck.webp" alt="" style="display: block; width: 100%; height: auto"><img class="wheel" src="images/wheel-back.webp" alt="" style="position: absolute; left: 14.13%; top: 64.82%; width: 15.55%; height: auto"><img class="wheel" src="images/wheel-front.webp" alt="" style="position: absolute; left: 74.19%; top: 64.82%; width: 15.55%; height: auto"></div></div></div>
+</main>
+<footer style="background: #6f1720; color: #f3eae1; padding: clamp(38px, 4vw, 56px) clamp(18px, 5vw, 72px) 22px">
+<div style="max-width: 1240px; margin: 0 auto">
+<div class="foot">
+<div>
+<img src="images/logo-light.png" alt="Farmer Bill's" style="display: block; width: min(100%, 190px); height: auto">
+<form onSubmit="{{join}}" style="margin-top: 20px; max-width: 380px">
+<label for="email" style="display: block; font-weight: 700; font-size: 17px">New batches, first dibs</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px">
+<input id="email" type="email" required="" placeholder="you@example.com" style="flex: 1 1 170px; min-width: 0; min-height: 46px; box-sizing: border-box; padding: 0 16px; border: 0; background: #f3eae1; color: #211410">
+<button type="submit" style="min-height: 46px; padding: 0 18px; border: 2px solid #f3eae1; background: transparent; color: #f3eae1; font-weight: 700">{{joinLabel}}</button>
+</div>
+</form>
+</div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Shop</h3><ul>
+<li><a href="index.html">Variety pack</a></li>
+<li><a href="index.html">Original</a></li>
+<li><a href="index.html">Datil Pepper</a></li>
+<li><a href="index.html">Garlic &amp; Herb</a></li>
+<li><a href="index.html">Smokehouse</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">About</h3><ul>
+<li><a href="#top">Our mission</a></li>
+<li><a href="https://fortmccoyranch.com">The ranch</a></li>
+<li><a href="index.html">Read the label</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Help</h3><ul>
+<li><a href="index.html">Questions</a></li>
+<li><a href="https://farmerbillsprovisions.com/pages/contact">Contact</a></li>
+<li><a href="https://farmerbillsprovisions.com/a/account/login">My subscription</a></li>
+<li><a href="https://farmerbillsprovisions.com/pages/refund-policy">Returns</a></li>
+</ul></div>
+<div><h3 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: 17px">Social</h3><div style="display: flex; flex-wrap: wrap; margin-top: 10px"><a href="https://www.instagram.com/farmerbillsprovisions/" aria-label="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"></circle></svg></a><a href="https://twitter.com/FarmerBills" aria-label="X" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5L20 20.5M20 3.5L4 20.5" fill="none" stroke="currentColor" stroke-width="2.6"></path></svg></a><a href="https://www.facebook.com/farmerbillsprovisions/" aria-label="Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: -8px; margin-right: 12px"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-8h2.8l.5-3.3h-3.3V7.8c0-1 .4-1.7 1.8-1.7H17V3.2C16.600 3.100 15.700 3 14.700 3 12.100 3 10.300 4.600 10.300 7.400v2.300H7.400V13h2.900v8z" fill="currentColor"></path></svg></a></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; margin-top: 34px; padding-top: 16px; border-top: 1px solid #b9797c; font-size: 15px">
+<span>© 2026 Farmer Bill's Provisions. Made in the USA.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 22px"><a href="https://farmerbillsprovisions.com/pages/terms-of-service">Terms</a><a href="https://farmerbillsprovisions.com/pages/privacy-policy">Privacy</a><a href="https://farmerbillsprovisions.com/pages/subscription-policy">Subscription policy</a></span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1040}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { open: false, joined: false };
+  }
+  renderVals() {
+    const s = this.state;
+    return {
+      open: s.open, dropCls: s.open ? 'drop open' : 'drop',
+      menu: () => this.setState({ open: !s.open }), shut: () => this.setState({ open: false }),
+      join: (e) => { e.preventDefault(); this.setState({ joined: true }); },
+      joinLabel: s.joined ? "You're in" : 'Sign me up'
+    };
+  }
+}
+</script>
+</body>
+</html>
