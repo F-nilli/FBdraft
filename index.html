@@ -19,8 +19,8 @@ button,input{font:inherit}button{cursor:pointer}
 summary{cursor:pointer}
 .links{display:flex}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.stage{position:sticky;top:0;height:clamp(620px,100vh,960px);height:clamp(620px,100svh,960px);overflow:hidden;--bw:clamp(270px,min(30vw,60vh),430px)}
-.passing{height:calc(clamp(620px,100vh,960px) + 250vh)}
+.stage{position:sticky;top:0;height:max(620px,100vh);height:max(620px,100svh);overflow:hidden;--bw:clamp(270px,min(30vw,60vh),max(430px,44.8vh))}
+.passing{height:calc(max(620px,100vh) + 250vh)}
 .copy{position:relative;z-index:7;width:58%;padding:clamp(100px,14vh,132px) 0 0;pointer-events:none}.flav{display:flex;gap:10px}.sw{width:62px;height:76px}.scrim{display:none}
 .bag{position:absolute;left:0;top:0;width:var(--bw);transform-origin:50% 50%}
 .it{position:absolute;pointer-events:none}.it img{display:block;width:100%;height:auto}
@@ -98,7 +98,7 @@ summary{cursor:pointer}
 <div class="scrim" aria-hidden="true"></div>
 <div style="padding: 0 clamp(18px, 5vw, 72px)">
 <div class="copy">
-<h1 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(62px, min(12.2vw, 22vh), 190px); line-height: .86; letter-spacing: -.045em; white-space: nowrap">STEAK,<br>TO-GO.</h1>
+<h1 style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-weight: 400; font-size: clamp(62px, min(12.2vw, 22vh), max(190px, 19.8vh)); line-height: .86; letter-spacing: -.045em; white-space: nowrap">STEAK,<br>TO-GO.</h1>
 <p class="lede" style="margin: clamp(12px, 2.2vh, 20px) 0 0; max-width: 33em; font-size: clamp(15px, 1.35vw, 18px); line-height: 1.45">56g of protein in one bag. We cut it, season it, hang it and leave it alone. Air pulls the water out and the beef stays put. South African farmers worked that out before refrigerators.</p>
 <div class="pick" style="margin-top: clamp(16px, 3vh, 28px)">
 <div aria-live="polite"><p style="margin: 0; font-family: 'Archivo Black', Arial, sans-serif; font-size: 28px; line-height: 1.1">{{heroName}}</p><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.35">{{heroNote}}</p></div>
